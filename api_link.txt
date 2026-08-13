@@ -1,0 +1,7 @@
+API from mealdb
+
+1. https://www.themealdb.com/api/json/v1/1/categories.php
+
+2. https://www.themealdb.com/api/json/v1/1/filter.php?c={strCategory}
+
+3. https://www.themealdb.com/api/json/v1/1/lookup.php?i={idMeal}
